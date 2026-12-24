@@ -1,0 +1,24 @@
+RESULT n=229 q=5 cover=NO nodes=179 lp_leaves=167 union_leaves=0 max_depth=6 seconds=53.61 backend=highs-cpp
+RESULT n=229 q=5 cover=NO nodes=159 lp_leaves=149 union_leaves=0 max_depth=6 seconds=49.17 backend=highs-cpp
+RESULT n=229 q=5 cover=NO nodes=224 lp_leaves=211 union_leaves=0 max_depth=8 seconds=133.62 backend=highs-cpp
+RESULT n=229 q=5 cover=NO nodes=292 lp_leaves=277 union_leaves=0 max_depth=10 seconds=138.88 backend=highs-cpp
+RESULT n=229 q=5 cover=NO nodes=292 lp_leaves=277 union_leaves=0 max_depth=10 seconds=123.52 backend=highs-cpp
+RESULT n=229 q=5 cover=NO nodes=179 lp_leaves=167 union_leaves=0 max_depth=6 seconds=104.62 backend=highs-cpp
+RESULT n=229 q=5 cover=NO nodes=224 lp_leaves=211 union_leaves=0 max_depth=8 seconds=103.67 backend=highs-cpp
+RESULT n=229 q=5 cover=NO nodes=263 lp_leaves=247 union_leaves=0 max_depth=8 seconds=132.92 backend=highs-cpp
+RESULT n=229 q=5 cover=NO nodes=237 lp_leaves=223 union_leaves=0 max_depth=8 seconds=154.81 backend=highs-cpp
+RESULT n=229 q=5 cover=NO nodes=273 lp_leaves=257 union_leaves=0 max_depth=8 seconds=150.51 backend=highs-cpp
+RESULT n=229 q=5 cover=NO nodes=185 lp_leaves=173 union_leaves=0 max_depth=6 seconds=68.09 backend=highs-cpp
+RESULT n=229 q=5 cover=NO nodes=179 lp_leaves=167 union_leaves=0 max_depth=6 seconds=64.59 backend=highs-cpp
+RESULT n=229 q=5 cover=NO nodes=428 lp_leaves=407 union_leaves=0 max_depth=10 seconds=129.11 backend=highs-cpp
+RESULT n=229 q=5 cover=NO nodes=512 lp_leaves=489 union_leaves=0 max_depth=12 seconds=158.22 backend=highs-cpp
+RESULT n=229 q=5 cover=NO nodes=160 lp_leaves=149 union_leaves=0 max_depth=6 seconds=45.40 backend=highs-cpp
+RESULT n=229 q=5 cover=NO nodes=389 lp_leaves=371 union_leaves=0 max_depth=12 seconds=75.01 backend=highs-cpp
+RESULT n=229 q=5 cover=NO nodes=359 lp_leaves=341 union_leaves=0 max_depth=11 seconds=65.98 backend=highs-cpp
+RESULT n=229 q=5 cover=NO nodes=250 lp_leaves=235 union_leaves=0 max_depth=8 seconds=53.09 backend=highs-cpp
+RESULT n=229 q=5 cover=NO nodes=179 lp_leaves=167 union_leaves=0 max_depth=6 seconds=49.00 backend=highs-cpp
+RESULT n=229 q=5 cover=NO nodes=253 lp_leaves=239 union_leaves=0 max_depth=8 seconds=51.48 backend=highs-cpp
+RESULT n=229 q=5 cover=NO nodes=415 lp_leaves=395 union_leaves=0 max_depth=10 seconds=72.22 backend=highs-cpp
+COMBINED n=229 cover=False nodes=5635 lp_leaves=5319 max_depth=12
+OK certs/n229_q5.json: n=229 q=5 cover=NO leaves={'lp': 5319}
+ALL CHECKS PASS

@@ -1,0 +1,54 @@
+RESULT n=183 q=5 cover=NO nodes=124 lp_leaves=111 union_leaves=0 max_depth=3 seconds=22.76 backend=highs-cpp
+RESULT n=182 q=5 cover=NO nodes=146 lp_leaves=131 union_leaves=0 max_depth=3 seconds=25.36 backend=highs-cpp
+RESULT n=184 q=5 cover=NO nodes=47 lp_leaves=41 union_leaves=0 max_depth=3 seconds=9.58 backend=highs-cpp
+RESULT n=185 q=5 cover=NO nodes=36 lp_leaves=31 union_leaves=0 max_depth=3 seconds=7.20 backend=highs-cpp
+RESULT n=181 q=5 cover=NO nodes=179 lp_leaves=161 union_leaves=0 max_depth=3 seconds=33.58 backend=highs-cpp
+RESULT n=186 q=5 cover=NO nodes=25 lp_leaves=21 union_leaves=0 max_depth=2 seconds=4.88 backend=highs-cpp
+RESULT n=187 q=5 cover=NO nodes=25 lp_leaves=21 union_leaves=0 max_depth=2 seconds=6.08 backend=highs-cpp
+skip n=190 q=5
+RESULT n=188 q=5 cover=NO nodes=25 lp_leaves=21 union_leaves=0 max_depth=2 seconds=9.28 backend=highs-cpp
+RESULT n=189 q=5 cover=NO nodes=25 lp_leaves=21 union_leaves=0 max_depth=2 seconds=9.20 backend=highs-cpp
+RESULT n=192 q=5 cover=NO nodes=113 lp_leaves=101 union_leaves=0 max_depth=3 seconds=20.82 backend=highs-cpp
+RESULT n=191 q=5 cover=NO nodes=146 lp_leaves=131 union_leaves=0 max_depth=3 seconds=29.41 backend=highs-cpp
+RESULT n=193 q=5 cover=NO nodes=256 lp_leaves=231 union_leaves=0 max_depth=3 seconds=45.79 backend=highs-cpp
+RESULT n=194 q=5 cover=NO nodes=256 lp_leaves=231 union_leaves=0 max_depth=3 seconds=41.24 backend=highs-cpp
+RESULT n=195 q=5 cover=NO nodes=245 lp_leaves=221 union_leaves=0 max_depth=3 seconds=38.92 backend=highs-cpp
+RESULT n=196 q=5 cover=NO nodes=234 lp_leaves=211 union_leaves=0 max_depth=3 seconds=41.19 backend=highs-cpp
+RESULT n=197 q=5 cover=NO nodes=256 lp_leaves=231 union_leaves=0 max_depth=3 seconds=61.62 backend=highs-cpp
+skip n=200 q=5
+RESULT n=198 q=5 cover=NO nodes=256 lp_leaves=231 union_leaves=0 max_depth=3 seconds=61.56 backend=highs-cpp
+RESULT n=202 q=5 cover=NO nodes=585 lp_leaves=537 union_leaves=0 max_depth=6 seconds=185.10 backend=highs-cpp
+RESULT n=201 q=5 cover=NO nodes=1013 lp_leaves=937 union_leaves=0 max_depth=6 seconds=290.60 backend=highs-cpp
+RESULT n=203 q=5 cover=NO nodes=458 lp_leaves=419 union_leaves=0 max_depth=6 seconds=149.31 backend=highs-cpp
+RESULT n=199 q=5 cover=NO nodes=1639 lp_leaves=1521 union_leaves=0 max_depth=6 seconds=412.19 backend=highs-cpp
+RESULT n=204 q=5 cover=NO nodes=295 lp_leaves=267 union_leaves=0 max_depth=4 seconds=124.50 backend=highs-cpp
+RESULT n=205 q=5 cover=NO nodes=256 lp_leaves=231 union_leaves=0 max_depth=3 seconds=116.89 backend=highs-cpp
+RESULT n=206 q=5 cover=NO nodes=256 lp_leaves=231 union_leaves=0 max_depth=3 seconds=124.29 backend=highs-cpp
+RESULT n=207 q=5 cover=NO nodes=256 lp_leaves=231 union_leaves=0 max_depth=3 seconds=87.60 backend=highs-cpp
+skip n=210 q=5
+RESULT n=208 q=5 cover=NO nodes=256 lp_leaves=231 union_leaves=0 max_depth=3 seconds=86.90 backend=highs-cpp
+RESULT n=209 q=5 cover=NO nodes=256 lp_leaves=231 union_leaves=0 max_depth=3 seconds=73.11 backend=highs-cpp
+RESULT n=211 q=5 cover=NO nodes=572 lp_leaves=523 union_leaves=0 max_depth=5 seconds=199.71 backend=highs-cpp
+RESULT n=212 q=5 cover=NO nodes=438 lp_leaves=399 union_leaves=0 max_depth=4 seconds=190.77 backend=highs-cpp
+RESULT n=213 q=5 cover=NO nodes=399 lp_leaves=363 union_leaves=0 max_depth=4 seconds=155.70 backend=highs-cpp
+RESULT n=216 q=5 cover=NO nodes=256 lp_leaves=231 union_leaves=0 max_depth=3 seconds=92.68 backend=highs-cpp
+RESULT n=215 q=5 cover=NO nodes=282 lp_leaves=255 union_leaves=0 max_depth=4 seconds=104.68 backend=highs-cpp
+RESULT n=214 q=5 cover=NO nodes=321 lp_leaves=291 union_leaves=0 max_depth=4 seconds=134.10 backend=highs-cpp
+RESULT n=217 q=5 cover=NO nodes=256 lp_leaves=231 union_leaves=0 max_depth=3 seconds=62.60 backend=highs-cpp
+skip n=220 q=5
+RESULT n=218 q=5 cover=NO nodes=256 lp_leaves=231 union_leaves=0 max_depth=3 seconds=68.37 backend=highs-cpp
+RESULT n=219 q=5 cover=NO nodes=256 lp_leaves=231 union_leaves=0 max_depth=3 seconds=75.00 backend=highs-cpp
+RESULT n=221 q=5 cover=NO nodes=256 lp_leaves=231 union_leaves=0 max_depth=3 seconds=73.30 backend=highs-cpp
+RESULT n=222 q=5 cover=NO nodes=256 lp_leaves=231 union_leaves=0 max_depth=3 seconds=86.69 backend=highs-cpp
+RESULT n=223 q=5 cover=NO nodes=386 lp_leaves=351 union_leaves=0 max_depth=4 seconds=111.63 backend=highs-cpp
+RESULT n=224 q=5 cover=NO nodes=295 lp_leaves=267 union_leaves=0 max_depth=4 seconds=105.70 backend=highs-cpp
+RESULT n=225 q=5 cover=NO nodes=256 lp_leaves=231 union_leaves=0 max_depth=3 seconds=87.81 backend=highs-cpp
+RESULT n=226 q=5 cover=NO nodes=256 lp_leaves=231 union_leaves=0 max_depth=3 seconds=92.51 backend=highs-cpp
+RESULT n=228 q=5 cover=NO nodes=1296 lp_leaves=1201 union_leaves=0 max_depth=6 seconds=357.11 backend=highs-cpp
+RESULT n=227 q=5 cover=NO nodes=1492 lp_leaves=1385 union_leaves=0 max_depth=6 seconds=376.20 backend=highs-cpp
+FAIL/TIMEOUT n=229 q=5 exit=124
+FAIL/TIMEOUT n=230 q=5 exit=124
+FAIL/TIMEOUT n=231 q=5 exit=124
+FAIL/TIMEOUT n=232 q=5 exit=124
+xargs: ./run_one.sh: terminated by signal 15
+xargs: ./run_one.sh: terminated by signal 15

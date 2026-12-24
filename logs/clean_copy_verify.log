@@ -1,0 +1,62 @@
+OK /tmp/clean688/certs/n251_q7.json: n=251 q=7 cover=NO leaves={'lp': 1}
+q=7 NO certificates: ['n251_q7.json']
+OK /tmp/clean688/certs/n180_q5.json: n=180 q=5 cover=NO leaves={'lp': 21}
+OK /tmp/clean688/certs/n181_q5.json: n=181 q=5 cover=NO leaves={'lp': 161}
+OK /tmp/clean688/certs/n182_q5.json: n=182 q=5 cover=NO leaves={'lp': 131}
+OK /tmp/clean688/certs/n183_q5.json: n=183 q=5 cover=NO leaves={'lp': 111}
+OK /tmp/clean688/certs/n184_q5.json: n=184 q=5 cover=NO leaves={'lp': 41}
+OK /tmp/clean688/certs/n185_q5.json: n=185 q=5 cover=NO leaves={'lp': 31}
+OK /tmp/clean688/certs/n186_q5.json: n=186 q=5 cover=NO leaves={'lp': 21}
+OK /tmp/clean688/certs/n187_q5.json: n=187 q=5 cover=NO leaves={'lp': 21}
+OK /tmp/clean688/certs/n188_q5.json: n=188 q=5 cover=NO leaves={'lp': 21}
+OK /tmp/clean688/certs/n189_q5.json: n=189 q=5 cover=NO leaves={'lp': 21}
+OK /tmp/clean688/certs/n190_q5.json: n=190 q=5 cover=NO leaves={'lp': 21}
+OK /tmp/clean688/certs/n191_q5.json: n=191 q=5 cover=NO leaves={'lp': 131}
+OK /tmp/clean688/certs/n192_q5.json: n=192 q=5 cover=NO leaves={'lp': 101}
+OK /tmp/clean688/certs/n193_q5.json: n=193 q=5 cover=NO leaves={'lp': 231}
+OK /tmp/clean688/certs/n194_q5.json: n=194 q=5 cover=NO leaves={'lp': 231}
+OK /tmp/clean688/certs/n195_q5.json: n=195 q=5 cover=NO leaves={'lp': 221}
+OK /tmp/clean688/certs/n196_q5.json: n=196 q=5 cover=NO leaves={'lp': 211}
+OK /tmp/clean688/certs/n197_q5.json: n=197 q=5 cover=NO leaves={'lp': 231}
+OK /tmp/clean688/certs/n198_q5.json: n=198 q=5 cover=NO leaves={'lp': 231}
+OK /tmp/clean688/certs/n199_q5.json: n=199 q=5 cover=NO leaves={'lp': 1521}
+OK /tmp/clean688/certs/n200_q5.json: n=200 q=5 cover=NO leaves={'lp': 1119}
+OK /tmp/clean688/certs/n201_q5.json: n=201 q=5 cover=NO leaves={'lp': 937}
+OK /tmp/clean688/certs/n202_q5.json: n=202 q=5 cover=NO leaves={'lp': 537}
+OK /tmp/clean688/certs/n203_q5.json: n=203 q=5 cover=NO leaves={'lp': 419}
+OK /tmp/clean688/certs/n204_q5.json: n=204 q=5 cover=NO leaves={'lp': 267}
+OK /tmp/clean688/certs/n205_q5.json: n=205 q=5 cover=NO leaves={'lp': 231}
+OK /tmp/clean688/certs/n206_q5.json: n=206 q=5 cover=NO leaves={'lp': 231}
+OK /tmp/clean688/certs/n207_q5.json: n=207 q=5 cover=NO leaves={'lp': 231}
+OK /tmp/clean688/certs/n208_q5.json: n=208 q=5 cover=NO leaves={'lp': 231}
+OK /tmp/clean688/certs/n209_q5.json: n=209 q=5 cover=NO leaves={'lp': 231}
+OK /tmp/clean688/certs/n210_q5.json: n=210 q=5 cover=NO leaves={'lp': 231}
+OK /tmp/clean688/certs/n211_q5.json: n=211 q=5 cover=NO leaves={'lp': 523}
+OK /tmp/clean688/certs/n212_q5.json: n=212 q=5 cover=NO leaves={'lp': 399}
+OK /tmp/clean688/certs/n213_q5.json: n=213 q=5 cover=NO leaves={'lp': 363}
+OK /tmp/clean688/certs/n214_q5.json: n=214 q=5 cover=NO leaves={'lp': 291}
+OK /tmp/clean688/certs/n215_q5.json: n=215 q=5 cover=NO leaves={'lp': 255}
+OK /tmp/clean688/certs/n216_q5.json: n=216 q=5 cover=NO leaves={'lp': 231}
+OK /tmp/clean688/certs/n217_q5.json: n=217 q=5 cover=NO leaves={'lp': 231}
+OK /tmp/clean688/certs/n218_q5.json: n=218 q=5 cover=NO leaves={'lp': 231}
+OK /tmp/clean688/certs/n219_q5.json: n=219 q=5 cover=NO leaves={'lp': 231}
+OK /tmp/clean688/certs/n220_q5.json: n=220 q=5 cover=NO leaves={'lp': 231}
+OK /tmp/clean688/certs/n221_q5.json: n=221 q=5 cover=NO leaves={'lp': 231}
+OK /tmp/clean688/certs/n222_q5.json: n=222 q=5 cover=NO leaves={'lp': 231}
+OK /tmp/clean688/certs/n223_q5.json: n=223 q=5 cover=NO leaves={'lp': 351}
+OK /tmp/clean688/certs/n224_q5.json: n=224 q=5 cover=NO leaves={'lp': 267}
+OK /tmp/clean688/certs/n225_q5.json: n=225 q=5 cover=NO leaves={'lp': 231}
+OK /tmp/clean688/certs/n226_q5.json: n=226 q=5 cover=NO leaves={'lp': 231}
+OK /tmp/clean688/certs/n227_q5.json: n=227 q=5 cover=NO leaves={'lp': 1385}
+OK /tmp/clean688/certs/n228_q5.json: n=228 q=5 cover=NO leaves={'lp': 1201}
+OK /tmp/clean688/certs/n229_q5.json: n=229 q=5 cover=NO leaves={'lp': 5319}
+q=5 NO certificates: n=[180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229]
+contiguous from 180: 180..229 (50 values)
+q=3 witnesses verified for all 50 NO-certificate n; hence L(n)=3 there
+q=5 witnesses verified at n=[251, 252, 253, 257, 258, 260, 261, 262, 263, 267, 269, 270, 271, 272]; hence L(n)>=5 there, first such n <= 251
+negative control OK (equal-weights mutation rejected: LP certificate fails 133 !< 123 at path {5: 3, 7: 5})
+negative control OK (dropped root branch rejected: reflection reps [2, 3] vs [0, 2, 3])
+negative control OK (incomplete assignment rejected)
+ALL CHECKS PASS
+SUMMARY L(n)=3 for 180<=n<=229; q=5 NO also at []; L(n)>=5 at n=[251, 252, 253, 257, 258, 260, 261, 262, 263, 267, 269, 270, 271, 272]
+SUMMARY L(251)=5 exactly (q=5 witness + q=7 NO certificate)
