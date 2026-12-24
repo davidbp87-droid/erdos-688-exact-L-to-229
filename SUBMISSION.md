@@ -29,7 +29,7 @@ a stdlib-only verifier (verify_all.py) replays every certificate tree and
 witness from the definitions, with negative controls. Covering witnesses
 were found by simulated annealing and checked directly.
 
-Repository: REPO_URL (commit COMMIT)
+Repository: https://github.com/davidbp87-droid/erdos-688-exact-L-to-229 (commit 4f38b3e)
 Verify: clone, then `python3 verify_all.py` (no LP solver needed).
 
 Novelty caveat: searches on 2026-12-24 found no exact values beyond 179 and
